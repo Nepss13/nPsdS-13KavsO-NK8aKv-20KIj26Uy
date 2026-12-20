@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17172f">
+    <meta name="robots" content="noindex, nofollow">
+    <meta
+      name="description"
+      content="Birlikte biriktirdiğimiz küçük güzel şeylere dair bir yıl sonu notu."
+    >
+    <title>Bizim 2026'mız</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-glow page-glow--pink" aria-hidden="true"></div>
+    <div class="page-glow page-glow--blue" aria-hidden="true"></div>
+
+    <main class="lock-screen" id="lock-screen" aria-labelledby="lock-title">
+      <section class="lock-card">
+        <div class="lock-heart" aria-hidden="true">♡</div>
+        <p class="eyebrow">KÜÇÜK BİR SÜRPRİZİN VAR</p>
+        <h1 id="lock-title">Bu hikâye<br><em>sana özel.</em></h1>
+        <p class="lock-copy">Devam etmek için sana verdiğim şifreyi gir.</p>
+        <form class="password-form" id="password-form">
+          <label class="password-label" for="password">ŞİFRE</label>
+          <input
+            class="password-input"
+            id="password"
+            name="password"
+            type="password"
+            placeholder="Şifreni buraya yaz"
+            autocomplete="off"
+            autocapitalize="characters"
+            spellcheck="false"
+            aria-describedby="password-error"
+            required
+          >
+          <p class="password-error" id="password-error" role="alert" hidden>Bu şifre olmadı, bir daha dener misin? ♡</p>
+          <button class="button button--primary password-submit" type="submit">
+            Hikâyeyi aç <span aria-hidden="true">♡</span>
+          </button>
+        </form>
+        <p class="lock-footnote">Tüm sevgimle, sadece senin için... <span aria-hidden="true">✦</span></p>
+      </section>
+    </main>
+
+    <main class="recap" id="recap" aria-labelledby="page-title" hidden>
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Başa dön">Küçük bir sevgi turu ♡ <span>✳</span></a>
+        <p class="topbar-note">BİZİM YILIMIZ · 2026</p>
+      </header>
+
+      <div class="progress" aria-label="Hikâye ilerlemesi">
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <span class="slide-count" id="slide-count" aria-live="polite">01 / 06</span>
+      </div>
+
+      <div class="story" id="story">
+        <section class="slide slide--cover is-active" data-slide="0" aria-labelledby="page-title">
+          <div class="polaroid-frame polaroid-frame--cover">
+            <img class="polaroid-image" src="our-memory13.jpg" alt="Birlikte çekilmiş güzel bir anımız">
+            <span class="photo-sun" aria-hidden="true">☼</span>
+            <span class="photo-caption">bizim hikâyemiz</span>
+            <span class="photo-heart" aria-hidden="true">♡</span>
+          </div>
+          <div class="slide-copy">
+            <p class="eyebrow">BİZİM KÜÇÜK YIL ÖZETİMİZ</p>
+            <h1 id="page-title" tabindex="-1">Bir yıl,<br><em>bin güzel an.</em></h1>
+            <p class="intro">Bu yılın en sevdiğim kısmı neydi biliyormusun?<br><strong style="font-size: larger; font-style: italic;">seninle geçirdiğim her an.</strong></p>
+            <button class="button button--primary" data-next>
+              Devam et bakalım <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="slide slide--number" data-slide="1" aria-labelledby="slide-two-title" hidden>
+          <div class="photo-gallery" role="group" aria-label="Birlikte geçirdiğimiz 12 güzel an">
+            <figure class="gallery-photo gallery-photo--special">
+              <img src="our-memory1.jpg" alt="Birlikte geçirdiğimiz anı 1">
+              <figcaption>01</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory2.jpg" alt="Birlikte geçirdiğimiz anı 2">
+              <figcaption>02</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory3.jpg" alt="Birlikte geçirdiğimiz anı 3">
+              <figcaption>03</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory4.jpg" alt="Birlikte geçirdiğimiz anı 4">
+              <figcaption>04</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory5.jpg" alt="Birlikte geçirdiğimiz anı 5">
+              <figcaption>05</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory6.jpg" alt="Birlikte geçirdiğimiz anı 6">
+              <figcaption>06</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory7.jpg" alt="Birlikte geçirdiğimiz anı 7">
+              <figcaption>07</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory8.jpg" alt="Birlikte geçirdiğimiz anı 8">
+              <figcaption>08</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory9.jpg" alt="Birlikte geçirdiğimiz anı 9">
+              <figcaption>09</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory10.jpg" alt="Birlikte geçirdiğimiz anı 10">
+              <figcaption>10</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory11.jpg" alt="Birlikte geçirdiğimiz anı 11">
+              <figcaption>11</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="our-memory12.jpg" alt="Birlikte geçirdiğimiz anı 12">
+              <figcaption>12</figcaption>
+            </figure>
+          </div>
+          <div class="slide-copy">
+            <p class="eyebrow">BU YILIN EN GÜZEL SAYISI</p>
+            <h2 id="slide-two-title">Birlikte biriktirdiğimiz<br><em>küçük güzel şeyler.</em></h2>
+            <p class="body-copy">Seninle gerçidiğim her küçük an her güzel gün benim için çok değerli bir anı. Senin yanında olmayı, senin sevgini dibine kadar hissetmeyi çok ama çok seviyorum.</p>
+            <span class="sticker">favori yerim, senin yanın ♡</span>
+          </div>
+        </section>
+
+        <section class="slide slide--quote" data-slide="2" aria-labelledby="slide-three-title" hidden>
+          <div class="polaroid-frame polaroid-frame--quote">
+            <img class="polaroid-image" src="our-memory14.jpg" alt="Gülümseyerek hatırladığımız bir anımız">
+            <span class="photo-sun" aria-hidden="true">☼</span>
+            <span class="photo-caption">yanımda en güzel hâlin</span>
+            <span class="photo-heart" aria-hidden="true">♡</span>
+          </div>
+          <div class="quote-card">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p class="eyebrow">SANA DAİR BİR NOT</p>
+            <h2 id="slide-three-title">Yanında istediğim şekilde olabilmek, Yanında kendim olabilmek,<br><em>en sevdiğim his.</em></h2>
+            <p class="body-copy">Gülüşün, sesin, o güzel gözlerin, ama özellikle en doğal halin... Bu yılın en güzel tesadüfü sensin. (Bu arada benim bu tip ne burda amk)</p>
+            <span class="quote-flower" aria-hidden="true">✿</span>
+          </div>
+        </section>
+
+        <section class="slide slide--song" data-slide="3" aria-labelledby="slide-four-title" hidden>
+          <div class="polaroid-pair" role="group" aria-label="Birlikte çekilmiş iki güzel an">
+            <figure class="polaroid-frame polaroid-frame--song">
+              <img class="polaroid-image" src="our-memory15.jpg" alt="Seninle birlikte yaptığımız güzel bir an">
+              <span class="photo-sun" aria-hidden="true">☼</span>
+              <figcaption class="photo-caption">♡ beraber her şey güzel ♡</figcaption>
+              <span class="photo-heart" aria-hidden="true">♡</span>
+            </figure>
+            <figure class="polaroid-frame polaroid-frame--song">
+              <img class="polaroid-image" src="our-memory16.jpg" alt="Birlikte geçirdiğimiz başka güzel bir an">
+              <span class="photo-sun" aria-hidden="true">☼</span>
+              <figcaption class="photo-caption">♡ seninle, herşey çok güzel. ♡</figcaption>
+              <span class="photo-heart" aria-hidden="true">♡</span>
+            </figure>
+          </div>
+          <div class="slide-copy">
+            <p class="eyebrow">SENİNLE HER ŞEY DAHA GÜZEL</p>
+            <h2 id="slide-four-title">Seninle yaptığım<br><em>her şeyi çok seviyorum.</em></h2>
+            <p class="body-copy">Seninle geçirdiğim sıradan bir gün bile unutamayacağım bir anıya dönüşüyor. Hala daha verdiğin hediyelere bakıp gülümsüyorum, o günleri düşünüp gülümsüyorum. Her gün içimden düşündürüp <strong>"Ben ne kadar şanslı bir insanım ya"</strong> dedirttiğin için sana çok teşekkür ederim hayatım.</p>
+            <span class="sticker">seninle geçen her an ♡</span>
+          </div>
+        </section>
+
+        <section class="slide slide--memory" data-slide="4" aria-labelledby="slide-five-title" hidden>
+          <div class="polaroid-frame polaroid-frame--memory polaroid-frame--special">
+            <img class="polaroid-image" src="our-memory1.jpg" alt="Sevgili olduğumuz dönüm noktasından özel bir fotoğraf">
+            <span class="photo-caption">♡ ♡ ♡</span>
+            <span class="photo-heart" aria-hidden="true">♡</span>
+          </div>
+          <div class="slide-copy">
+            <p class="eyebrow">TEKRAR YAŞAMAK İSTEDİĞİM AN</p>
+            <h2 id="slide-five-title">İşte hayatımın<br><em>dönüm noktası.</em></h2>
+            <p class="body-copy">Sevgili olduğumuz o gün, seni ilk defa öptüğüm o gün, benim için aklımdan çıkaramadığım bir gündü. Senin beni seçtiğin günden bu yana, senin gibi biriyle tanıştığımın verdiği bu mutluluk tarif edilemez. Bu hayata sayısız kez yeniden gelsem, yine seni severdim, yine sana ısınırdım bunu bil hayatım. Seni gerçekten <strong style="font-size: larger; font-style: italic; color: pink;">çok ama çok seviyorum.</strong> (Parkta oynadığımız anıyı koymak istiyordum ama bu anımızı çok seviyorum ♡)</p>
+            <span class="sticker">anı koleksiyonumuzdan ✧</span>
+          </div>
+        </section>
+
+        <section class="slide slide--final" data-slide="5" aria-labelledby="slide-six-title" hidden>
+          <div class="polaroid-frame polaroid-frame--final">
+            <img class="polaroid-image" src="our-memory1.jpg" alt="Birlikte kurduğumuz güzel geleceğe dair bir anımız">
+            <span class="photo-sun" aria-hidden="true">☼</span>
+            <span class="photo-caption">nice yeni anılara</span>
+            <span class="photo-heart" aria-hidden="true">♡</span>
+          </div>
+          <div class="slide-copy">
+            <div class="final-sparkles" aria-hidden="true">✦　♡　✳</div>
+            <p class="eyebrow">VE ŞİMDİ, YENİ BİR SAYFA</p>
+            <h2 id="slide-six-title">2027'de de<br><em>çok mutlu anılar biriktirmek istiyorum seninle.</em></h2>
+            <p class="body-copy">Yeni yılda çok daha güzel anılarla, mutlulukla ve bir ömür boyu birlikte olma dileğiyle hayatım. İyiki varsın, iyiki hayatımdasın ve iyiki seni tanımışım birtanem...</p>
+            <p class="signature">Seni çok seviyorum <span aria-hidden="true">♡</span></p>
+            <button class="button button--light" data-restart>
+              Baştan bir daha yaşa <span aria-hidden="true">↻</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <nav class="story-controls" aria-label="Hikâye kontrolleri">
+        <button class="icon-button" id="previous" type="button" aria-label="Önceki sayfa" disabled>
+          <span aria-hidden="true">←</span>
+        </button>
+        <div class="story-dots" id="story-dots" aria-label="Sayfa seçimi"></div>
+        <button class="icon-button" id="next" type="button" aria-label="Sonraki sayfa">
+          <span aria-hidden="true">→</span>
+        </button>
+      </nav>
+
+      <footer class="footer-note">biraz nostalji, bolca sevgi <span aria-hidden="true">♡</span></footer>
+    </main>
+  </body>
+</html>
