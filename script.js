@@ -3,7 +3,7 @@ const passwordInput = document.querySelector("#password");
 const passwordError = document.querySelector("#password-error");
 const lockScreen = document.querySelector("#lock-screen");
 const recap = document.querySelector("#recap");
-const passwordHash = "5aafcfeb8de1e7a3a623e6b2aa7f5620b98c38b12f5d41513af5318d15ceea66";
+const passwordHash = "40bfa8b41e31b751ced5c5666bfeaa66da4bc1635eedc882197d56dc28a61362";
 
 function revealRecap() {
   lockScreen.removeEventListener("animationend", finishUnlock);
